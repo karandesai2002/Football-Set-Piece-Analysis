@@ -2,20 +2,37 @@
 
 ![Football](https://img.shields.io/badge/Football-Tactical%20Analysis-19644b) ![Set pieces](https://img.shields.io/badge/Set%20Pieces-5%20Routines-3478b8) ![Video](https://img.shields.io/badge/Video%20Production-iMovie-7855a5)
 
-![The Art of Deception title slide](slides/01-title.png)
+## 🎬 Watch the Full Documentary
+
+[![Watch The Art of Deception on Google Drive](slides/01-title.png)](https://drive.google.com/file/d/1fFoBcwRprIooEHhSbvJQ1pQbVe4GsXZE/view?usp=drive_link)
+
+[![Watch the full documentary](https://img.shields.io/badge/PLAY-Full%20Documentary%20%E2%80%A2%208%20min-19644b?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1fFoBcwRprIooEHhSbvJQ1pQbVe4GsXZE/view?usp=drive_link)
+
+**[▶ Watch the complete eight-minute narrated analysis](https://drive.google.com/file/d/1fFoBcwRprIooEHhSbvJQ1pQbVe4GsXZE/view?usp=drive_link)**
+
+1080p | Five set-piece routines | Original narration | Real match examples | Supporting statistics
+
+The full video is the primary deliverable for the Kanso Analytics challenge. It explains the tactical reasoning, real-world examples and cross-sport inspiration behind each routine. The animated GIFs, coaching considerations and research below complement the documentary.
+
+### Documentary chapters
+
+| Chapter | Topic |
+|---|---|
+| Introduction | The Art of Deception |
+| 01 | The Avalanche |
+| 02 | The Vacuum |
+| 03 | The Trojan Horse |
+| 04 | The Inbound Switch |
+| 05 | The Lasso Special 2.0 |
+| Conclusion | Five tactical advantages |
+
+## Project overview
 
 **Five routines. Five tactical advantages. One shared principle: create the space before delivering the ball.**
 
 An independent tactical analysis project submitted for the **Kanso Analytics 1 Year Anniversary Analysis Challenge (December 2026)**. The project explores two corners, two free kicks and one throw-in system through original animated tactical simulations, match research and cross-sport thinking.
 
 This was my first experience with tactical telestration, set-piece analysis and video production in iMovie. I wanted to move beyond simply illustrating a successful delivery and explore how coordinated movement, disguise and decision-making can create the opportunity itself.
-
-## Watch the project
-
-- **Full eight-minute narrated documentary:** The original competition submission includes tactical breakdowns, match examples and supporting statistics. [Contact the author](https://karanndesai.com) for access while public sharing permissions are confirmed.
-- **Animation showcase:** All five routines are embedded below, with MP4 versions linked alongside them.
-
-<!-- Replace the documentary line with a cleared public viewing link when available. -->
 
 ## Routine overview
 
