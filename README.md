@@ -2,7 +2,7 @@
 
 ![Football](https://img.shields.io/badge/Football-Tactical%20Analysis-19644b) ![Set pieces](https://img.shields.io/badge/Set%20Pieces-5%20Routines-3478b8) ![Video](https://img.shields.io/badge/Video%20Production-iMovie-7855a5)
 
-![The Art of Deception title slide](slides/01-title.png)
+![The Art of Deception title slide](01-title.png)
 
 **Five routines. Five tactical advantages. One shared principle: create the space before delivering the ball.**
 
@@ -31,9 +31,9 @@ This was my first experience with tactical telestration, set-piece analysis and 
 
 **Principle: split a compact attacking stack into simultaneous threats.**
 
-![Animated corner routine showing four coordinated runs](animations/01-avalanche.gif)
+![Animated corner routine showing four coordinated runs](01-avalanche.gif)
 
-[Full-resolution animation (MP4)](animations/01-avalanche.mp4)
+[Full-resolution animation (MP4)](01-avalanche.mp4)
 
 Four attackers begin in a compact stack. On the delivery cue, they separate into four distinct lanes: near post, central six-yard area, penalty spot and far post. The illustrated delivery targets the near-post runner, but the other routes can become primary targets in rehearsed variations.
 
@@ -41,7 +41,7 @@ Four attackers begin in a compact stack. On the delivery cue, they separate into
 - **Match inspiration:** John Stones' goal for England against Panama at the 2018 World Cup illustrates the importance of movement and separation before the header.
 - **Coaching emphasis:** Synchronise the runs with the delivery, avoid unlawful blocking and vary the target when defenders anticipate the primary option.
 
-![Arsenal corner goal comparison](slides/02-arsenal-corners.png)
+![Arsenal corner goal comparison](02-arsenal-corners.png)
 
 Arsenal recorded 41 Premier League corner goals from summer 2021 to 4 December 2024, seven more than the next-best club. This contextualises the value of set-piece preparation; it does not measure the proposed routine's effectiveness.
 
@@ -49,9 +49,9 @@ Arsenal recorded 41 Premier League corner goals from summer 2021 to 4 December 2
 
 **Principle: pull defenders away from the finishing zone before attacking it.**
 
-![Animated short corner and cutback](animations/02-vacuum.gif)
+![Animated short corner and cutback](02-vacuum.gif)
 
-[Full-resolution animation (MP4)](animations/02-vacuum.mp4)
+[Full-resolution animation (MP4)](02-vacuum.mp4)
 
 A short pass from A to B triggers C's overlapping run. A moves into an inside pocket to offer another option and draw a central defender away. D and E occupy their markers, creating space for F's delayed arrival. C delivers a cutback towards F before recovering defenders can close the space.
 
@@ -59,7 +59,7 @@ A short pass from A to B triggers C's overlapping run. A moves into an inside po
 - **Match inspiration:** Leon Bailey's goal for Aston Villa against Brentford in October 2022, following a short corner and cutback.
 - **Coaching emphasis:** Time the overlap, cutback and late arrival; recycle possession if the route is closed.
 
-![Chelsea short corner usage](slides/03-chelsea-short-corners.png)
+![Chelsea short corner usage](03-chelsea-short-corners.png)
 
 Chelsea took 60% of their corners short at the 2025 FIFA Club World Cup, compared with 21% across the tournament. These figures describe usage, not conversion rates.
 
@@ -67,9 +67,9 @@ Chelsea took 60% of their corners short at the 2025 FIFA Club World Cup, compare
 
 **Principle: conceal the intended receiver in plain sight.**
 
-![Animated disguised free kick](animations/03-trojan-horse.gif)
+![Animated disguised free kick](03-trojan-horse.gif)
 
-[Full-resolution animation (MP4)](animations/03-trojan-horse.mp4)
+[Full-resolution animation (MP4)](03-trojan-horse.mp4)
 
 Two attackers form an attacking mini-wall. As Player 2 approaches the ball, Player 3 turns into the penalty area. Rather than shooting directly, Player 2 plays a disguised grounded pass to Player 3, who controls and finishes on his second touch in the simulation.
 
@@ -81,9 +81,9 @@ Two attackers form an attacking mini-wall. As Player 2 approaches the ball, Play
 
 **Principle: one starting formation, four possible reads.**
 
-![Animated throw-in system showing all four reads](animations/04-inbound-switch.gif)
+![Animated throw-in system showing all four reads](04-inbound-switch.gif)
 
-[Full-resolution animation (MP4)](animations/04-inbound-switch.mp4)
+[Full-resolution animation (MP4)](04-inbound-switch.mp4)
 
 Inspired by basketball's sideline out-of-bounds plays and Thomas Grønnemark's emphasis on throw-in sequences, the thrower selects an option based on the opposition's response rather than executing a single predetermined pattern.
 
@@ -97,9 +97,9 @@ Inspired by basketball's sideline out-of-bounds plays and Thomas Grønnemark's e
 
 The primary backdoor option exploits the absence of an offside offence when receiving directly from a throw-in. Normal offside rules apply to subsequent play.
 
-![Basketball to football tactical inspiration](slides/05-basketball-inspiration.png)
+![Basketball to football tactical inspiration](05-basketball-inspiration.png)
 
-![Liverpool throw-in possession retention](slides/04-liverpool-throw-ins.png)
+![Liverpool throw-in possession retention](04-liverpool-throw-ins.png)
 
 In an official Liverpool interview, Grønnemark cited Tifo Football data showing possession retention from throw-ins under pressure rising from 45.4% in 2017/18 to 68.4% in 2018/19. Liverpool moved from 18th to first on that metric. The 23 percentage point increase is a descriptive comparison, not proof of causality or validation of the Inbound Switch.
 
@@ -107,9 +107,9 @@ In an official Liverpool interview, Grønnemark cited Tifo Football data showing
 
 **Principle: layer crossing routes to create a delayed far-post threat.**
 
-![Animated cross-sport free kick routine](animations/05-lasso-special.gif)
+![Animated cross-sport free kick routine](05-lasso-special.gif)
 
-[Full-resolution animation (MP4)](animations/05-lasso-special.mp4)
+[Full-resolution animation (MP4)](05-lasso-special.mp4)
 
 The scenario is fictional: the 95th minute, the score is 2-2, and one free kick remains. A and B make crossing runs at different depths, C occupies central defensive cover, and D delays his diagonal run towards the far post. A timed delivery finds D for a simulated winning header.
 
@@ -117,11 +117,11 @@ The scenario is fictional: the 95th minute, the score is 2-2, and one free kick 
 - **Inspiration:** Ted Lasso's fictional set piece, the American football Drive concept and the deeper diagonal route of Y-Cross.
 - **Coaching emphasis:** Coordinate crossing runs without obstructing defenders illegally, time D's movement onside and adjust the delivery to defensive positioning.
 
-![Ted Lasso, Drive and Y-Cross inspiration](slides/06-cross-sport-inspiration.png)
+![Ted Lasso, Drive and Y-Cross inspiration](06-cross-sport-inspiration.png)
 
 ## Tactical takeaways
 
-![Five tactical advantages](slides/07-tactical-advantages.png)
+![Five tactical advantages](07-tactical-advantages.png)
 
 | Advantage | Question for the coach |
 |---|---|
